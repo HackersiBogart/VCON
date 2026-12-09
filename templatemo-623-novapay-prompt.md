@@ -7,11 +7,11 @@ typical SaaS template. Avoid generic AI aesthetics (no cyan/purple
 gradients, no Inter, no centered hero with three-column icon grid).
 
 ## Color System
-- **Base**: deep dark slate `#0F1319` with layered surfaces `#141920`, `#1A2130`, `#1E2838`
-- **Accent**: sky blue `#4A9EE8` (primary), `#7EC8F0` (lighter), `#2A6AAA` (deeper)
-- **Text**: warm cream-tinted whites stepping down through `#E4EEF8`, `#8AAEC8`, `#506070`
+- **Base**: rich black `#090909` with layered surfaces `#11110F`, `#191711`, `#211D12`
+- **Accent**: refined gold `#D4AF37` (primary), `#F0D77A` (lighter), `#A98518` (deeper)
+- **Text**: warm cream tones stepping down through `#F5F0E3`, `#B8AA84`, `#756C55`
 - **Status**: green `#3DCC8E`, red `#E85A5A` for indicators only
-- **Borders**: low-contrast `#1E3050` and `#2A4060`
+- **Borders**: low-contrast `#342D1B` and `#514523`
 
 ## Typography
 - **Display / headlines**: Outfit (700–800), letter-spacing −0.03em

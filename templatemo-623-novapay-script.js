@@ -6,40 +6,19 @@
   Designed by TemplateMo  (https://templatemo.com)
 
   Modules:
-    1. Live ticker         — infinite CSS scroll with hover-pause
-    2. Trusted-by logos    — infinite CSS scroll
-    3. Nav scroll behavior — translateY snap on scroll past ticker
-    4. Mobile menu         — body-scroll-lock + landscape-safe layout
-    5. Stats counter       — IntersectionObserver count-up + bar fill
-    6. Sticky stack        — scroll-driven feature switcher with right-panel swap
-    7. Pricing toggle      — monthly / annual with dual price display
-    8. FAQ                 — independent accordion + expand/collapse all
-    9. Testimonials        — auto-scroll carousel with play/pause
-   10. Period switcher     — dashboard time range toggle (7D/1M/3M/1Y)
-   11. Silk reveals        — IntersectionObserver scroll-triggered animations
-   12. Phone 3D tilt       — window-wide mouse tracking with lerp easing
+    1. Trusted-by logos    — infinite CSS scroll
+    2. Nav scroll behavior — background transition on scroll
+    3. Mobile menu         — body-scroll-lock + landscape-safe layout
+    4. Stats counter       — IntersectionObserver count-up + bar fill
+    5. Sticky stack        — scroll-driven feature switcher with right-panel swap
+    6. Pricing toggle      — monthly / annual with dual price display
+    7. FAQ                 — independent accordion + expand/collapse all
+    8. Testimonials        — auto-scroll carousel with play/pause
+    9. Period switcher     — dashboard time range toggle (7D/1M/3M/1Y)
+   10. Silk reveals        — IntersectionObserver scroll-triggered animations
+   11. Phone 3D tilt       — window-wide mouse tracking with lerp easing
 ================================================================================
 */
-
-const tickerData=[
-  {sym:'BTC/USD',price:'$67,240',chg:'+2.14%',up:true},
-  {sym:'ETH/USD',price:'$3,480',chg:'+1.82%',up:true},
-  {sym:'EUR/USD',price:'1.0841',chg:'-0.12%',up:false},
-  {sym:'GBP/USD',price:'1.2620',chg:'+0.08%',up:true},
-  {sym:'USD/JPY',price:'154.32',chg:'+0.24%',up:false},
-  {sym:'S&P 500',price:'5,248',chg:'+0.62%',up:true},
-  {sym:'NASDAQ',price:'16,428',chg:'+0.91%',up:true},
-  {sym:'USD/SGD',price:'1.3420',chg:'-0.05%',up:false},
-  {sym:'AUD/USD',price:'0.6580',chg:'+0.18%',up:true},
-  {sym:'XAU/USD',price:'$2,318',chg:'+0.44%',up:true},
-];
-const track=document.getElementById('tickerTrack');
-[...tickerData,...tickerData].forEach(t=>{
-  const el=document.createElement('div');
-  el.className='ticker-item';
-  el.innerHTML=`<span class="ticker-sym">${t.sym}</span><span class="ticker-price">${t.price}</span><span class="${t.up?'ticker-up':'ticker-dn'}">${t.chg}</span>`;
-  track.appendChild(el);
-});
 
 const logos=['Stripe','Shopify','Notion','Linear','Vercel','Figma','Supabase','Railway','Loom','Calendly','Webflow','Intercom'];
 const lt=document.getElementById('logosTrack');
@@ -51,7 +30,6 @@ const lt=document.getElementById('logosTrack');
 });
 
 const nav=document.getElementById('mainNav');
-const ticker=document.querySelector('.ticker');
 window.addEventListener('scroll',()=>{
   nav.classList.toggle('scrolled',window.scrollY>10);
 });
